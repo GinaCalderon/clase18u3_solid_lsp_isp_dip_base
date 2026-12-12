@@ -7,6 +7,6 @@ public class NotificadorSms implements CanalNotificacion, EnviadorSms {
 
     @Override
     public String notificar(String mensaje) {
-        return enviarSms("099000111", mensaje);
+        return enviarSms("099000111", mensaje.replace("Pedido: ", ""));
     }
 }
